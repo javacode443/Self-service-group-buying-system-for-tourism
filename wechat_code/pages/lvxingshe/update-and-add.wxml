@@ -1,0 +1,50 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">旅行社账号</view>
+        <input  class="item-input" type="text"  disabled="{{ro.lvxingshezhanghao==true}}"  placeholder="旅行社账号" model:value="{{lvxingshezhanghao}}" />
+    </view>
+    <view class="item-box">
+        <view class="item-label">旅行社密码</view>
+        <input  class="item-input" type="text"  disabled="{{ro.lvxingshemima==true}}"  placeholder="旅行社密码" model:value="{{lvxingshemima}}" />
+    </view>
+    <view class="item-box">
+        <view class="item-label">旅行社姓名</view>
+        <input  class="item-input" type="text"  disabled="{{ro.lvxingshexingming==true}}"  placeholder="旅行社姓名" model:value="{{lvxingshexingming}}" />
+    </view>
+<view class="item-box"    bindtap="uploadtouxiang">
+    <view   class="item-label">头像</view>
+    <image  src="{{touxiangPath}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+    <view class="item-label" >性别</view>
+    <picker   class="down-item-picker"     bindchange="xingbieChange" value="{{xingbieIndex}}"  range="{{xingbieList}}">
+                <view class="down-item-picker-text">
+                    {{xingbieIndex||xingbieIndex==0?xingbieList[xingbieIndex]:"请选择性别"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box">
+        <view class="item-label">手机号</view>
+        <input  class="item-input" type="text"  disabled="{{ro.shoujihao==true}}"  placeholder="手机号" model:value="{{shoujihao}}" />
+    </view>
+    <view class="item-box">
+        <view class="item-label">身份证号</view>
+        <input  class="item-input" type="text"  disabled="{{ro.shenfenzhenghao==true}}"  placeholder="身份证号" model:value="{{shenfenzhenghao}}" />
+    </view>
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

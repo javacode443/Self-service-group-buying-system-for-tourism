@@ -1,0 +1,64 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">目的地</view>
+        <input  class="item-input" type="text"  disabled="{{ro.mudedi==true}}"  placeholder="目的地" model:value="{{mudedi}}" />
+    </view>
+    <view class="item-box">
+        <view class="item-label">交通方式</view>
+        <input  class="item-input" type="text"  disabled="{{ro.jiaotongfangshi==true}}"  placeholder="交通方式" model:value="{{jiaotongfangshi}}" />
+    </view>
+    <view class="item-box">
+        <view class="item-label">项目名称</view>
+        <input  class="item-input" type="text"  disabled="{{ro.xiangmumingcheng==true}}"  placeholder="项目名称" model:value="{{xiangmumingcheng}}" />
+    </view>
+    <view class="item-box">
+        <view class="item-label">住宿</view>
+        <input  class="item-input" type="text"  disabled="{{ro.zhusu==true}}"  placeholder="住宿" model:value="{{zhusu}}" />
+    </view>
+    <view class="item-box"  >
+        <view class="item-label">旅游时间</view>
+        <view class="down-item-picker"  bindtap="onlvyoushijianTap">
+            <view class="down-item-picker-text">         {{lvyoushijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showlvyoushijian}}" bind:dateHandler="lvyoushijianTap"></com-date>
+    <view class="item-box">
+        <view class="item-label">用户账号</view>
+        <input  class="item-input" type="text"  disabled="{{ro.yonghuzhanghao==true}}"  placeholder="用户账号" model:value="{{yonghuzhanghao}}" />
+    </view>
+    <view class="item-box">
+        <view class="item-label">用户姓名</view>
+        <input  class="item-input" type="text"  disabled="{{ro.yonghuxingming==true}}"  placeholder="用户姓名" model:value="{{yonghuxingming}}" />
+    </view>
+    <view class="item-box">
+        <view class="item-label">预算</view>
+        <input  class="item-input" type="text"  disabled="{{ro.yusuan==true}}"  placeholder="预算" model:value="{{yusuan}}" />
+    </view>
+    <view class="item-box"  >
+        <view class="item-label">签订时间</view>
+        <view class="down-item-picker"  bindtap="onqiandingshijianTap">
+            <view class="down-item-picker-text">         {{qiandingshijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showqiandingshijian}}" bind:dateHandler="qiandingshijianTap"></com-date>
+    <view class="item-box">
+        <view class="item-label">注意事项</view>
+        <input  class="item-input" type="text"  disabled="{{ro.zhuyishixiang==true}}"  placeholder="注意事项" model:value="{{zhuyishixiang}}" />
+    </view>
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

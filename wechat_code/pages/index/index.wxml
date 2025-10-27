@@ -1,0 +1,150 @@
+<view class="index-container">
+    <view class="content">
+
+<swiper indicator-dots="{{true}}" autoplay="{{true}}" interval="{{5000}}" class="swiper" vertical="{{false}}" interval="{{5000}}" duration="{{500}}"  indicator-color='#33333330'   indicator-active-color="#d84fa9"   autoplay="{{true}}"  circular="{{true}}">
+        <swiper-item class="swiper-item"  wx:for="{{swiperList}}" wx:if="{{index<=2}}" wx:key="{{index}}"       >
+            <image src="{{item.img}}" mode="aspectFill"   class="swiper-img"></image>
+            <view   wx:if="true"  class="swiper-title">{{item.title}}</view>
+        </swiper-item>
+    </swiper>
+
+<!-- 菜单栏menu -->
+
+
+        <view wx:if="{{true}}"   class="grid-box">
+            <view  wx:for="{{frontMenuList}}" wx:key="index" class="grid-box-item"  data-item="{{item}}"   bind:tap="menuTap">
+                <view >
+                    <text class="iconfont {{item.fontClass}} grid-icon" />
+                                        <text class="item-munu" >{{item.menu}}</text>
+                </view>
+            </view>
+        </view>
+
+
+<!-- 商品推荐 -->
+    <!-- 商品推荐 -->
+<view class="recommend-max-box">
+    <view class="title">
+        <text class="title-text">旅游信息推荐</text>
+    </view>
+    <view class="recommend-six">
+<view  class="recommend-box">
+<view class="recommend-item-top"  catchtap="toDetail"
+  data-tablename="lvyouxinxi"
+  data-item="{{lvyouxinxiList[0]}}"   >
+<view  wx:if="{{true}}"  class="recommend-item-top-title">目的地:{{lvyouxinxiList[0].mudedi}}</view>
+<view  wx:if="{{true}}"  class="recommend-item-top-title">旅游时间:{{lvyouxinxiList[0].lvyoushijian}}</view>
+<image  src="{{lvyouxinxiList[0].tupian}}" mode="aspectFill" class="recommend-item-top-img"/>
+</view>
+<view class="recommend-center-box">
+<view class="recommend-item-left-box"  catchtap="toDetail"
+      data-tablename="lvyouxinxi"
+      data-item="{{lvyouxinxiList[1]}}"   >
+    <view class="recommend-item-center-left-top">
+                                    <view  wx:if="{{true}}"  class="recommend-item-center-left-top-title">目的地:{{lvyouxinxiList[1].mudedi}}</view>
+                                                                                                                                <view  wx:if="{{true}}"  class="recommend-item-center-left-top-title">旅游时间:{{lvyouxinxiList[1].lvyoushijian}}</view>
+                                                <image  src="{{lvyouxinxiList[1].tupian}}" mode="aspectFill" class="recommend-item-center-left-top-img"/>
+                                                                                                                                                                    </view>
+    <view class="recommend-item-center-left-bottom" catchtap="toDetail"
+          data-tablename="lvyouxinxi"
+          data-item="{{lvyouxinxiList[2]}}" >
+                                    <view  wx:if="{{true}}"  class="recommend-item-center-left-bottom-title">目的地:{{lvyouxinxiList[2].mudedi}}</view>
+                                                                                                                                <view  wx:if="{{true}}"  class="recommend-item-center-left-bottom-title">旅游时间:{{lvyouxinxiList[2].lvyoushijian}}</view>
+                                                <image  src="{{lvyouxinxiList[2].tupian}}" mode="aspectFill" class="recommend-item-center-left-bottom-img"/>
+                                                                                                                                                                    </view>
+
+</view>
+<view class="recommend-item-right-box" >
+    <view  class="recommend-item-right-top" catchtap="toDetail"
+           data-tablename="lvyouxinxi"
+           data-item="{{lvyouxinxiList[3]}}"   >
+                                    <view  wx:if="{{true}}"  class="recommend-item-right-top-title">目的地:{{lvyouxinxiList[3].mudedi}}</view>
+                                                                                                                                <view  wx:if="{{true}}"  class="recommend-item-right-top-title">旅游时间:{{lvyouxinxiList[3].lvyoushijian}}</view>
+                                                <image  src="{{lvyouxinxiList[3].tupian}}" mode="aspectFill" class="recommend-item-right-top-img"/>
+                                                                                                                                                                
+    </view>
+    <view  class="recommend-item-right-bottom" catchtap="toDetail"
+           data-tablename="lvyouxinxi"
+           data-item="{{lvyouxinxiList[4]}}"   >
+                                    <view  wx:if="{{true}}"  class="recommend-item-right-bottom-title">目的地:{{lvyouxinxiList[4].mudedi}}</view>
+                                                                                                                                <view  wx:if="{{true}}"  class="recommend-item-right-bottom-title">旅游时间:{{lvyouxinxiList[4].lvyoushijian}}</view>
+                                                <image  src="{{lvyouxinxiList[4].tupian}}" mode="aspectFill" class="recommend-item-right-bottom-img"/>
+                                                                                                                                                                
+    </view>
+</view>
+</view>
+
+<view class="recommend-item-bottom-box"   bind:tap="toDetail"
+  data-tablename="lvyouxinxi"
+  data-item="{{lvyouxinxiList[5]}}"   >
+            <view  wx:if="{{true}}"  class="recommend-item-bottom-title">旅游信息：{{lvyouxinxiList[5].mudedi}}</view>
+                                    <image  src="{{lvyouxinxiList[5].tupian}}" mode="aspectFill" class="recommend-item-bottom-img"/>
+                                </view>
+</view>
+
+
+
+</view>
+
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 新闻资讯 -->
+<view wx:if="{{false && 3 == 3}}" class="idea newsIdea" >
+<view  class="news-box1">走的够远，才懂得前方依旧长路漫漫</view>
+<view  class="news-box2"></view>
+<view class="news-box3"></view>
+<view  class="news-box4"></view>
+</view>
+<view class="news-box">
+
+
+    <view class="news-title-box">
+        <view class="news-title-text">公告信息</view>
+        <text class="news-title-more" bind:tap="toNewsList">更多</text>
+    </view>
+    <!--  默认样式1ok,2ok,3ok,4ok-->
+<view class="news-list-box">
+<view class="news-list-item" wx:for="{{newsList}}" bind:tap="toNewsDetail" data-id="{{item.id}}" wx:key="index">
+    <image   class="list-item-image" src="{{baseURL+'/'+item.picture}}" mode="aspectFill"></image>
+<view class="list-item-body" >
+<view class="list-item-title">{{item.title}}</view>
+<view class="list-item-introduction">{{item.introduction}}</view>
+<view class="list-item-text">{{item.addtime}}</view>
+</view>
+
+</view>
+</view>
+
+
+<!--  默认样式5ok-->
+
+<!--  默认样式6ok-->
+
+    <!--  默认样式7ok-->
+
+
+
+    <!--  默认样式8ok-->
+
+
+
+</view>
+
+    
+
+
+
+    </view>
+</view>

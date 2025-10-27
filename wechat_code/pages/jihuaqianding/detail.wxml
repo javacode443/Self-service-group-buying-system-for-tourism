@@ -1,0 +1,100 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">目的地：</view>
+<view class="detail-item-text">{{detailList.mudedi}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">交通方式：</view>
+<view class="detail-item-text">{{detailList.jiaotongfangshi}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">项目名称：</view>
+<view class="detail-item-text">{{detailList.xiangmumingcheng}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">住宿：</view>
+<view class="detail-item-text">{{detailList.zhusu}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">旅游时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">用户账号：</view>
+<view class="detail-item-text">{{detailList.yonghuzhanghao}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">用户姓名：</view>
+<view class="detail-item-text">{{detailList.yonghuxingming}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">预算：</view>
+<view class="detail-item-text">{{detailList.yusuan}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">签订时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">注意事项：</view>
+<view class="detail-item-text">{{detailList.zhuyishixiang}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+
+
+
+</view>
+
+</view>
+</view>

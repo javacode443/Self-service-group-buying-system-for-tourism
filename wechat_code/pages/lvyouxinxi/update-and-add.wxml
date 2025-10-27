@@ -1,0 +1,67 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">目的地</view>
+        <input  class="item-input" type="text"  disabled="{{ro.mudedi==true}}"  placeholder="目的地" model:value="{{mudedi}}" />
+    </view>
+    <view class="item-box">
+        <view class="item-label">交通方式</view>
+        <input  class="item-input" type="text"  disabled="{{ro.jiaotongfangshi==true}}"  placeholder="交通方式" model:value="{{jiaotongfangshi}}" />
+    </view>
+    <view class="item-box">
+        <view class="item-label">住宿</view>
+        <input  class="item-input" type="text"  disabled="{{ro.zhusu==true}}"  placeholder="住宿" model:value="{{zhusu}}" />
+    </view>
+    <view class="item-box">
+        <view class="item-label">景点推荐</view>
+        <input  class="item-input" type="text"  disabled="{{ro.jingdiantuijian==true}}"  placeholder="景点推荐" model:value="{{jingdiantuijian}}" />
+    </view>
+    <view class="item-box"  >
+        <view class="item-label">旅游时间</view>
+        <view class="down-item-picker"  bindtap="onlvyoushijianTap">
+            <view class="down-item-picker-text">         {{lvyoushijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showlvyoushijian}}" bind:dateHandler="lvyoushijianTap"></com-date>
+<view class="item-box"    bindtap="uploadtupian">
+    <view   class="item-label">图片</view>
+    <image  src="{{tupianPath}}" mode="aspectFill"  class="item-img"></image>
+</view>
+    <view class="item-box">
+        <view class="item-label">团购价</view>
+        <input  class="item-input" type="text"  disabled="{{ro.groupprice==true}}"  placeholder="团购价" model:value="{{groupprice}}" />
+    </view>
+    <view class="item-box">
+        <view class="item-label">拼团人数</view>
+        <input  class="item-input" type="text"  disabled="{{ro.grouppeople==true}}"  placeholder="拼团人数" model:value="{{grouppeople}}" />
+    </view>
+    <view class="item-box">
+        <view class="item-label">当前人数</view>
+        <input  class="item-input" type="text"  disabled="{{ro.curpeople==true}}"  placeholder="当前人数" model:value="{{curpeople}}" />
+    </view>
+    <view class="item-box">
+        <view class="item-label">价格</view>
+        <input  class="item-input" type="text"  disabled="{{ro.price==true}}"  placeholder="价格" model:value="{{price}}" />
+    </view>
+<view class="item-box"  >
+    <view class="item-label">注意事项</view>
+
+    <textarea model:value="{{zhuyishixiang}}" placeholder="注意事项"     data-info="{{zhuyishixiang}}" maxlength="300" id="zhuyishixiang"></textarea>
+</view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>
